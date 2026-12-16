@@ -1,0 +1,6 @@
+{
+  "name": "RELIGHT RWANDA",
+  "description": "LED bulb repair, customer request tracking, and direct admin messaging platform for RELIGHT RWANDA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
